@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — Trinute</title>
+  <meta name="description" content="This week's Trinute menu: vegetarian breakfasts, lunches, dinners and snacks with carbs, protein, fats and calories on every dish.">
+  <link rel="icon" href="assets/seal-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/seal-180.png" alt="">
+      <span class="wordmark">Trinute<span class="dots"><i></i><i></i><i></i></span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="nav">
+      <a class="active" href="menu.html">Menu</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#plans">Plans</a>
+      <a href="index.html#consult">Consult</a>
+      <a class="btn btn-primary btn-sm" href="index.html#plans">Get started</a>
+    </nav>
+  </div>
+</header>
+
+<div class="menu-hero">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--mustard)">This week's menu</span>
+    <h1>The menu</h1>
+    <p class="lead">A new rotation every day. Tap any dish for ingredients and macros — the ring shows how its calories split between carbs, protein and fats.</p>
+  </div>
+</div>
+
+<div class="menu-bar">
+  <div class="wrap">
+    <div class="days" id="days"></div>
+    <div class="filters">
+      <div class="chips" id="types">
+        <button class="chip" data-type="all">All</button>
+        <button class="chip" data-type="breakfast">Breakfast</button>
+        <button class="chip" data-type="lunch">Lunch</button>
+        <button class="chip" data-type="dinner">Dinner</button>
+        <button class="chip" data-type="snack">Snacks</button>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <label class="toggle">Diet
+          <select id="diet">
+            <option value="all">All vegetarian</option>
+            <option value="Vegan">Vegan</option>
+            <option value="High protein">High protein</option>
+            <option value="Low carb">Low carb</option>
+            <option value="Gluten free">Gluten free</option>
+          </select>
+        </label>
+        <label class="toggle">Portion
+          <select id="portion">
+            <option value="0.8">Lean · ~1400 kcal</option>
+            <option value="1" selected>Balance · ~1800 kcal</option>
+            <option value="1.25">Build · ~2200 kcal</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="menu-body">
+  <div class="wrap" id="menu-root"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/seal-180.png" alt=""><span class="wordmark">Trinute</span></a>
+        <p>Clear guidance. Solid results.<br>Personalised vegetarian macro meal plans, Bengaluru.</p>
+      </div>
+      <div><h4>Eat</h4><ul><li><a href="menu.html">Menu</a></li><li><a href="index.html#plans">Plans</a></li><li><a href="index.html#how">How it works</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="index.html#consult">Nutritionists</a></li><li><a href="#">Careers</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#">FAQ</a></li><li><a href="#">Delivery areas</a></li><li><a href="index.html#consult">Contact</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Trinute. All rights reserved.</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div>
+  </div>
+</footer>
+
+<dialog id="meal-dialog"></dialog>
+<script src="assets/meals.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

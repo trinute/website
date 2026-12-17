@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trinute — Macro-based vegetarian nutrition</title>
+  <meta name="description" content="Trinute: personalised vegetarian macro meal plans, designed by nutritionists and delivered fresh in Bengaluru. Clear guidance. Solid results.">
+  <link rel="icon" href="assets/seal-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/seal-180.png" alt="">
+      <span class="wordmark">Trinute<span class="dots"><i></i><i></i><i></i></span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="nav">
+      <a href="menu.html">Menu</a>
+      <a href="#how">How it works</a>
+      <a href="#plans">Plans</a>
+      <a href="#consult">Consult</a>
+      <a class="btn btn-primary btn-sm" href="#plans">Get started</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--mustard)">Macro-based vegetarian nutrition</span>
+      <h1>Three macros.<br>One plan made <em>for you.</em></h1>
+      <p class="lead">Trinute balances carbs, protein and fats to your body and your goal — then cooks it, portions it and delivers it fresh every morning. All vegetarian, always.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#plans">Choose a plan</a>
+        <a class="btn btn-ghost" href="menu.html">See this week's menu</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>100%</b><span>vegetarian</span></div>
+        <div><b>30+</b><span>rotating dishes</span></div>
+        <div><b>±5 g</b><span>macro accuracy</span></div>
+      </div>
+    </div>
+    <div class="hero-seal">
+      <img src="assets/seal.png" alt="Trinute — Clear guidance. Solid results.">
+    </div>
+  </div>
+</section>
+
+<div class="macro-strip">
+  <div class="wrap">
+    <div><i style="background:var(--carbs)"></i><p style="margin:0"><b>Carbs</b><span>Slow-release grains and millets for steady energy</span></p></div>
+    <div><i style="background:var(--protein)"></i><p style="margin:0"><b>Protein</b><span>Paneer, tofu, tempeh and lentils in every meal</span></p></div>
+    <div><i style="background:var(--fats)"></i><p style="margin:0"><b>Fats</b><span>Nuts, seeds and cold-pressed oils, measured</span></p></div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">How it works</span>
+        <h2>Clear guidance, start to finish</h2>
+      </div>
+      <p class="lead">No calorie maths, no guesswork. Tell us your goal and we handle the rest.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Talk to a nutritionist</h3><p>A short consult covers your goal, routine, preferences and any medical needs.</p></div>
+      <div class="step"><div class="num">2</div><h3>Get your macro targets</h3><p>We set daily carbs, protein and fats — and adjust them as you progress.</p></div>
+      <div class="step"><div class="num">3</div><h3>Pick from the menu</h3><p>Choose your meals each week, or let us choose for you within your macros.</p></div>
+      <div class="step"><div class="num">4</div><h3>Eat, track, repeat</h3><p>Fresh meals at your door by 8 am, with macros printed on every box.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">On the menu this week</span>
+        <h2>Food you'll want to eat</h2>
+      </div>
+      <a class="btn btn-dark" href="menu.html">Full menu →</a>
+    </div>
+    <div class="meal-grid" id="menu-preview"></div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Plans</span>
+        <h2>Choose your plan</h2>
+      </div>
+      <p class="lead">Weekly prices, 6 days a week. Pause or cancel any time.</p>
+    </div>
+    <div class="plan-grid">
+      <div class="plan" data-base="2499">
+        <h3>Lean</h3>
+        <p class="plan-desc">For steady fat loss while keeping muscle.</p>
+        <div class="kcal-picker"><button class="on" data-add="0">1200 kcal</button><button data-add="300">1400 kcal</button><button data-add="600">1600 kcal</button></div>
+        <div class="price"><b>₹2,499</b> <small>/ week</small></div>
+        <ul><li>2 meals + 1 snack a day</li><li>High-protein, lower carb</li><li>Monthly nutritionist check-in</li></ul>
+        <a class="btn btn-dark" href="#consult">Start Lean</a>
+      </div>
+      <div class="plan featured" data-base="3499">
+        <span class="tag">Most popular</span>
+        <h3>Balance</h3>
+        <p class="plan-desc">Everyday energy and maintenance.</p>
+        <div class="kcal-picker"><button data-add="-300">1600 kcal</button><button class="on" data-add="0">1800 kcal</button><button data-add="400">2200 kcal</button></div>
+        <div class="price"><b>₹3,499</b> <small>/ week</small></div>
+        <ul><li>3 meals + 1 snack a day</li><li>Even carb / protein / fat split</li><li>Fortnightly nutritionist check-in</li></ul>
+        <a class="btn btn-primary" href="#consult">Start Balance</a>
+      </div>
+      <div class="plan" data-base="4299">
+        <h3>Build</h3>
+        <p class="plan-desc">For training days and muscle gain.</p>
+        <div class="kcal-picker"><button class="on" data-add="0">2200 kcal</button><button data-add="500">2600 kcal</button><button data-add="900">3000 kcal</button></div>
+        <div class="price"><b>₹4,299</b> <small>/ week</small></div>
+        <ul><li>3 meals + 2 snacks a day</li><li>140 g+ protein daily</li><li>Weekly nutritionist check-in</li></ul>
+        <a class="btn btn-dark" href="#consult">Start Build</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap">
+    <img src="assets/brand-mockup.jpg" alt="Trinute tote bags, meal box with macro label, app and business cards">
+    <div>
+      <span class="eyebrow">Why Trinute</span>
+      <h2>Every box tells you exactly what's in it</h2>
+      <p class="lead">Each meal is weighed to the gram and labelled with its carbs, protein, fats and calories — so you always know where you stand.</p>
+      <ul>
+        <li><i style="background:var(--carbs)"></i><span><b>Vegetarian by design</b>, not as an afterthought. Indian and global dishes.</span></li>
+        <li><i style="background:var(--protein)"></i><span><b>Real nutritionists</b> set and review your targets — not just an algorithm.</span></li>
+        <li><i style="background:var(--fats)"></i><span><b>Compostable packaging</b>, delivered fresh across Bengaluru.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="consult" id="consult">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Free consultation</span>
+      <h2>Talk to a Trinute nutritionist</h2>
+      <p class="lead">Fifteen minutes on a call. We'll suggest a plan and calorie level — no commitment.</p>
+    </div>
+    <form class="form" id="consult-form">
+      <div class="row">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <div class="row">
+        <label>Goal
+          <select name="goal"><option>Lose weight</option><option>Maintain</option><option>Build muscle</option><option>Manage a condition</option></select>
+        </label>
+        <label>Diet
+          <select name="diet"><option>Vegetarian</option><option>Vegan</option><option>Jain</option><option>Eggetarian</option></select>
+        </label>
+      </div>
+      <label>Anything we should know?<textarea name="notes" rows="3"></textarea></label>
+      <button class="btn btn-dark" type="submit">Book my consult</button>
+      <p class="form-done">Thanks! A Trinute nutritionist will call you within one working day.</p>
+      <p class="form-note">We'll only use your details to arrange your consultation.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/seal-180.png" alt=""><span class="wordmark">Trinute</span></a>
+        <p>Clear guidance. Solid results.<br>Personalised vegetarian macro meal plans, Bengaluru.</p>
+      </div>
+      <div><h4>Eat</h4><ul><li><a href="menu.html">Menu</a></li><li><a href="#plans">Plans</a></li><li><a href="#how">How it works</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="#consult">Nutritionists</a></li><li><a href="#">Careers</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#">FAQ</a></li><li><a href="#">Delivery areas</a></li><li><a href="#consult">Contact</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© <span id="yr">2026</span> Trinute. All rights reserved.</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div>
+  </div>
+</footer>
+
+<dialog id="meal-dialog"></dialog>
+<script src="assets/meals.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
