@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200">
+  <!--
+    Trinute mark: three interlaced leaf outlines (carbs, protein, fats), each holding a sprig.
+    Use as <svg><use href="assets/logo.svg#mark"/></svg>; set the CSS halo variable on the svg element to the colour
+    behind the logo so the over/under gaps match the background.
+  -->
+  <defs>
+    <g id="sprig">
+      <path d="M-2 0 C 18 -2, 38 2, 60 -3" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+      <ellipse cx="14" cy="-9" rx="9.2" ry="4.3" transform="rotate(-45 14 -9)"/>
+      <ellipse cx="18" cy="9" rx="9.2" ry="4.3" transform="rotate(40 18 9)"/>
+      <ellipse cx="32" cy="-10" rx="9.2" ry="4.3" transform="rotate(-40 32 -10)"/>
+      <ellipse cx="36" cy="8" rx="9.2" ry="4.3" transform="rotate(38 36 8)"/>
+      <ellipse cx="50" cy="-12" rx="8.6" ry="4.1" transform="rotate(-35 50 -12)"/>
+      <ellipse cx="66" cy="-6" rx="8.0" ry="3.8" transform="rotate(-10 66 -6)"/>
+    </g>
+    <path id="leaf" d="M-46 0 Q 18 -46 84 0 Q 18 46 -46 0 Z" fill="none" stroke-linejoin="round"/>
+    <g id="mark">
+      <!-- sprigs underneath -->
+      <g transform="translate(100 100) rotate(-105)" fill="#3f8f47" stroke="#3f8f47"><use xlink:href="#sprig" href="#sprig"/></g>
+      <g transform="translate(100 100) rotate(15)" fill="#2a9d8f" stroke="#2a9d8f"><use xlink:href="#sprig" href="#sprig"/></g>
+      <g transform="translate(100 100) rotate(135)" fill="#e8912d" stroke="#e8912d"><use xlink:href="#sprig" href="#sprig"/></g>
+      <!-- leaf outlines, each with a halo so it reads as woven over the one beneath -->
+      <g transform="translate(100 100) rotate(-105)">
+        <use xlink:href="#leaf" href="#leaf" stroke="var(--halo, #ffffff)" stroke-width="14"/>
+        <use xlink:href="#leaf" href="#leaf" stroke="#3f8f47" stroke-width="7.5"/>
+      </g>
+      <g transform="translate(100 100) rotate(15)">
+        <use xlink:href="#leaf" href="#leaf" stroke="var(--halo, #ffffff)" stroke-width="14"/>
+        <use xlink:href="#leaf" href="#leaf" stroke="#2a9d8f" stroke-width="7.5"/>
+      </g>
+      <g transform="translate(100 100) rotate(135)">
+        <use xlink:href="#leaf" href="#leaf" stroke="var(--halo, #ffffff)" stroke-width="14"/>
+        <use xlink:href="#leaf" href="#leaf" stroke="#e8912d" stroke-width="7.5"/>
+      </g>
+      <!-- re-draw the start of the first leaf on top so all three interlock -->
+      <g transform="translate(100 100) rotate(-105)">
+        <clipPath id="lock"><rect x="-52" y="-50" width="30" height="100"/></clipPath>
+        <g clip-path="url(#lock)">
+          <use xlink:href="#leaf" href="#leaf" stroke="var(--halo, #ffffff)" stroke-width="14"/>
+          <use xlink:href="#leaf" href="#leaf" stroke="#3f8f47" stroke-width="7.5"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#mark" href="#mark"/>
+</svg>
